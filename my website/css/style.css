@@ -1,0 +1,914 @@
+*{
+   margin: 0;
+  padding: 0;
+  font-family: "Raleway", sans-serif;
+}
+html{
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+    
+}
+#preloader{
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  position: fixed;
+  background-color: #000;
+  z-index: 100;
+
+}
+#preloader::before{
+  content: "";
+  position: absolute;
+  top: calc(50% - 30px);
+  left: calc(50% - 30px);
+  border: 6px solid #f4a321;
+  border-top-color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: animate-preloader 3s linear infinite;
+}
+@keyframes animate-preloader{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.container {
+    margin: 0px 100px;
+}
+.topbar {
+  /* margin-top: 50px; */
+  position: fixed;
+  padding: 30px 0px;
+  width: 100%;
+  font-size: 13px;
+  z-index: 100;
+}
+.topbar.topbackground{
+  background-color: #fff;
+  box-shadow: 1px 2px 10px #000;
+  z-index: 120;
+}
+.back{
+  position: fixed;
+  background-color: #888;
+  color: white;
+  z-index: 101;
+  padding: 10px;
+  /* border-radius: 50%; */
+  bottom: 10px;
+  right: 30px;
+  /* display: none; */
+}
+.back a{
+  color: white;
+}
+
+.topbar .element {
+  display: flex;
+  gap: 30rem;
+}
+    
+.topbar .element a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    /* margin-left: 60px;
+    padding-right: 40x; */
+}
+.topbar .logo a {
+  color: white;
+  margin-top: 25px;
+  font-size: 20px;
+  margin-left: 30px;
+}
+.topbar .element ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+.topbar .element ul li a {
+    font-size: 13px;
+    color: rgba(255, 255, 255, .5);
+}
+.topbar .element ul li a:hover {
+  color: white;
+  transition: 2s ease;
+}
+.topbar .element ul li {
+  position: relative;
+}
+.topbar .element ul .active::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: -10px;
+}
+.topbar .element ul .active a {
+  color: #ffffff;
+}
+.bg {
+  width: 100%;
+  height: 100vh;
+  /* position: relative; */
+  background: url(../images/bg_3.jpg);
+  background-repeat: no-repeat;
+  background-position: center ;
+  background-size: cover;
+  justify-content: center;
+  align-content: center;
+  /* overflow: hidden; */
+}
+.bg .overlay{
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+}
+
+    
+    
+.bg .text {
+  font-size: 75px;
+  margin-top: -95px;
+  justify-self: center;
+  text-transform: capitalize;
+  color: #fff;
+  text-align: center;
+  position: absolute;
+  padding: 10px 0px;
+  width: 100%;
+    
+    
+    
+}
+.bg .text h1 {
+  font-size: 75px;
+  padding-bottom: 20px;
+}
+.bg .text h5 {
+  opacity: 1;
+  color: #ffffffb3;
+  padding-bottom: 30px;
+  font-weight: 300;
+  font-size: 20px;
+}
+.bg .text a {
+    border: 1px solid white;
+    padding: 15px 30px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    transition: .2s ease;
+}    
+.bg .text a:hover {
+    color: black;
+    background: white;
+}
+.about {
+    padding: 120px 0px;
+    background-color: white;
+    
+
+}
+.about .element {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.about .text {
+    margin-left: 10rem;
+}
+.about .text h4 {
+    font-size: 16px;
+    font-family:  "Raleway", sans-serif;
+    text-transform: uppercase;
+    color: #d4d4d4;
+    letter-spacing: .5em;
+    font-weight: 300; 
+}
+.about .text h2 {
+    color: black;
+    font-size: 3.5rem;
+    font-weight: 300;
+    font-family: "Playfair Display", serif;
+    line-height: 1.1;
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+.about .text p {
+    margin-top: 0px;
+    margin-bottom: 1.5rem;
+    font-size: 16px;
+    font-family: "Raleway", sans-serif;
+    color: #b8b8b8;
+    line-height: 1.6;
+}
+.about .text a {
+    border: 2px solid #ccc;
+    padding: 14px 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #999999;
+    font-size: 16px;
+}
+.about .text a:hover {
+    color: #ffffff;
+    background-color: #fda403;
+    transition: .2s ease-in;
+}
+.about .images img {
+    width: 100%;
+    height: 50vh;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  /* background-color: ; */
+}
+
+/* ===== OFFER HEADER ===== */
+.offer-header {
+  padding: 120px 0 80px;
+  background: #f8f9fa;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 300;
+  font-family: "Raleway", sans-serif;
+  letter-spacing: .5em;
+  color: #d4d4d4;
+  display: block;
+  margin-bottom: 10px;
+  /* background-color: #b8b8b8; */
+}
+
+.offer-header h2 {
+  font-family: "Playfair Display", serif;
+  color: black;
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.offer-header p {
+  color: #b8b8b8;
+  font-size: 20px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* ===== OFFER CARDS ===== */
+.special-menu {
+  padding-bottom: 100px;
+  background-color: #f8f9fa;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+}
+
+.col {
+  flex: 1;
+   background-color: white;
+   padding-bottom: 50px;
+}
+
+.menu-card {
+  text-align: center;
+  /* padding: 30px;background-color: white; */
+}
+
+.menu-card img {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.price {
+  display: block;
+  color: #ff7a00;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.menu-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.menu-card p {
+  color: #999;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn-order {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #ff7a00;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-order:hover {
+  background: #e86c00;
+}
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: #fff;
+}
+
+/* ===== HEADER ===== */
+.deli-header {
+  text-align: center;
+  padding: 100px 20px 40px;
+  background-color: #ffffff;
+}
+
+.deli-header h1 {
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.deli-header p {
+  color: #b5b5b5;
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+/* ===== TABS ===== */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.menu-tabs button {
+  padding: 12px 28px;
+  border: 2px solid #ddd;
+  background: transparent;
+  font-size: 13px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  color: #bbb;
+}
+
+.menu-tabs button.active,
+.menu-tabs button:hover {
+  border-color: #000;
+  color: #000;
+}
+
+/* ===== MENU ITEMS ===== */
+.menu-section {
+  padding: 40px 100px 80px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 80px;
+  row-gap: 50px;
+}
+
+.menu-item {
+  display: flex;
+  gap: 20px;
+}
+
+.menu-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.menu-text h3 {
+  margin: 0px 0px 8px;
+  font-size: 20px;
+  line-height: 1.45;
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+}
+
+.menu-text p {
+  margin: 0px 0px 16px;
+  color: #b8b8b8;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  font-family: "Raleway", sans-serif;;
+}
+
+.price {
+  color: #f4a321;
+  font-size: 24px;
+  font-family: "Playfair Display", serif;;
+  font-weight: 600;
+}
+/* ===== MENU HEADER ===== */
+.menu-header {
+  padding: 120px 0 80px;
+  background: #f8f9fa;
+}
+
+.topic {
+  font-size: 56px;
+  font-weight: 300;
+  font-family: "Playfair Display", serif;
+  line-height: 1.1;
+  color: black;
+  display: block;
+  margin-bottom: 10px;
+  /* background-color: #b8b8b8; */
+}
+
+.menu-header h2 {
+  font-family: "Playfair Display", serif;
+  color: black;
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.menu-header p {
+  margin: 0px 0px 16px;
+  color: #b8b8b8;
+  font-size: 20px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* ===== MENU CARDS ===== */
+.food-menu {
+  padding-bottom: 100px;
+  background-color: #f8f9fa;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+}
+
+.colum {
+  flex: 1;
+   background-color: white;
+   padding-bottom: 50px;
+}
+
+.menu-card {
+  text-align: center;
+}
+
+.menu-card img {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.price {
+  display: block;
+  color: #ff7a00;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.menu-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.menu-card p {
+  color: #999;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn-order {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #ff7a00;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-order:hover {
+  background: #e86c00;
+}
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: #fff;
+}
+
+/* /-----* GALLERY SECTION *-----/ */
+.gallery-head {
+  padding: 120px 0 80px;
+  background: #ffffff;
+}
+
+.head {
+  font-size: 56px;
+  font-weight: 300;
+  font-family: "Playfair Display", serif;
+  line-height: 1.1;
+  text-align: center;
+  color: black;
+  display: block;
+  margin-bottom: 10px;
+}
+.gallery-head p {
+  margin: 0px 0px 16px;
+  color: #b8b8b8;
+  font-size: 20px;
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+}
+ .img {
+  margin-top: 70px;
+  margin-bottom: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 3fr)); 
+  column-gap: 80px;
+  row-gap: 10px;
+}
+/* /-----* GET IN TOUCH SECTION *-----/ */
+
+.get-in{
+  background-color: #f8f9fa;
+  padding: 110px 0px;
+}
+.get-in .element .down{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+.get-in .element .down form{
+  width: 55%;
+}
+.get-in .element .down form .div{
+  margin-bottom: 20px;
+}
+.get-in .element .down form .div input{
+  font-size: 18px;
+  background-color:#e6e6e6 ;
+  /* color: #e6e6e6; */
+  border: none;
+  outline: none;
+  width: 90%;
+  padding: 15px;
+}
+.get-in .element .down form .then input{
+  padding: 15px 15px 200px 15px ;
+}
+.get-in .element .down form button{
+  border: none;
+  outline: none;
+  background-color: #fda403;
+  font-size: 16px;
+  color: white;
+  padding: 15px 30px;
+}
+.get-in .element .down form button:hover{
+ background-color: #cb8402; 
+ transition: 0.3s;
+}
+.get-in .element .up{
+  text-align: center;
+}
+.get-in .element .up h3{
+  font-size: 56px;
+  font-weight: normal;
+  margin-left: 80px;
+}
+.get-in .element .up p{
+  font-size: 20px;
+  color: #b8b8b8;
+  line-height: 1.5;
+  width: 50%;
+  margin-left: 340px; 
+}
+.get-in .element .yup .mages img{
+  width: 370px;
+  height: 250px;
+}
+.get-in .element .yup .street p {
+  font-size: 16px;
+  font-family: "Raleway", sans-serif;
+  color: black;
+  margin-bottom: 10px;
+  width: 70%;
+  
+}
+.get-in .element .yup .street a {
+  font-size: 16px;
+  color: #fda403;
+}
+.get-in .element .yup .street{
+  margin-top: 20px;
+}
+.get-in .element .yup .street .peace{
+  margin-bottom: 30px;
+}
+.get-in .element .yup .street .gain{
+  margin-bottom: 30px;
+}
+.get-in .element .yup .street .gain  span{
+  display: block;
+  margin-bottom: 10px;
+}
+.get-in .element .yup .street .ban a{
+  text-decoration: none;
+}
+/* ******--- footer------******* */
+.footer {
+  background-color: #222222;
+  padding: 112px 0px;
+}
+.footer .element .left {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+.footer .element .left .anc ul li {
+  text-align: left;
+  list-style: none;
+  margin-bottom: 20px;
+}
+.footer .element .left  .anc ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #ffffff4d;
+}
+.footer .element .left  .anc ul li a:hover {
+  color: #fda403;
+  transition: .3s all ease;
+}
+.footer .element .left h3 {
+  font-size: 14px;
+  color: #ffffff99;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+}
+.footer .element .left p {
+  width: 350px;
+  font-size: 16px;
+  margin: 0px 0px 16px;
+  color: #ffffff4d;
+
+}
+.footer .element .right {
+  text-align: center; 
+}
+.footer .element .right p {
+  font-size: 16px;
+  font-family: "Raleway", sans-serif;
+  color: #ffffff4d;
+  margin-bottom: 120px;
+}
+footer .element .right .icons {
+  background-color: #ffffff0d;
+}
+.footer {
+  position: relative;
+  /* background-color: black; */
+  padding: 50px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 1000px) {
+  .topbar{
+    flex-direction: column;
+    /* background-color: #000; */
+    align-items: center;
+  }
+  .topbar .element ul{
+  flex-wrap: wrap;
+  display: none;
+  padding-top: 15px;
+  }
+  .bg{
+    /* height: 70vh; */
+    /* background-position: center; */
+  }
+  .logo{
+    height: 70vh;
+    background-position: center;
+
+  }
+  .row{
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  /* Footer: stack columns on narrow screens */
+  .footer .element { display: block; }
+  .footer .element .left { display: block; }
+  .footer .element .left > * { margin-bottom: 24px; }
+  .footer .element .left .anc ul { display: block; }
+  .footer .element .right { margin-top: 20px; text-align: center; }
+
+  /* Get-in section: display block and adjust */
+  .get-in .element .down{
+    display: block;
+  }
+  .get-in .element .up{
+    text-align: center;
+  }
+  .get-in .element .up h3{
+    margin-left: 0;
+    font-size: 36px;
+  }
+  .get-in .element .up p{
+    margin-left: 0;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  .get-in .element .down form .div input{
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .get-in .element .down form .then input{
+    padding: 15px;
+    height: 120px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .get-in .element .down form button{
+    width: 100%;
+    margin-bottom: 10px ;
+    max-width: 200px;
+  }
+}
+
+/* About section: responsive rules for narrower screens */
+@media screen and (max-width: 1000px) {
+  .about{
+    padding: 60px 0;
+  }
+  .about .element{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .about .text{
+    margin-left: 0;
+    width: 100%;
+    padding: 0 16px;
+    text-align: center;
+  }
+  .about .text h4{
+    letter-spacing: .4em;
+    font-size: 14px;
+  }
+  .about .text h2{
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .about .text p{
+    font-size: 15px;
+    margin: 0 auto 16px;
+    max-width: 720px;
+  }
+  .about .text a{
+    display: inline-block;
+    padding: 12px 18px;
+    margin-top: 10px;
+  }
+  .about .images{
+    width: 100%;
+  }
+  .about .images img{
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    object-fit: cover;
+  }
+
+  /* Menu items: stack vertically and center */
+  .menu-item{
+    display: block;
+    text-align: center;
+    gap: 15px;
+  }
+  .menu-item img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+  }
+  .menu-text h3{
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  .menu-text p{
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  .menu-text h3{
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  .menu-text p{
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  .price{
+    font-size: 20px;
+  }
+
+  /* Get-in section: center text and adjust form */
+  .get-in .element .up{
+    text-align: center;
+  }
+  .get-in .element .up h3{
+    margin-left: 0;
+    font-size: 36px;
+  }
+  .get-in .element .up p{
+    margin-left: 0;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  .get-in .element .down form .div input{
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .get-in .element .down form .then input{
+    padding: 15px;
+    height: 120px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .get-in .element .down form button{
+    width: 100%;
+    max-width: 200px;
+  }
+}
